@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Trang cá nhân của Hà Văn Đoàn, sinh viên CNTT3, Trường Đại học Giao thông vận tải. Định hướng học lập trình Frontend.">
+  <title>Hà Văn Đoàn | Trang cá nhân</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#noi-dung">Đến nội dung chính</a>
+  <header class="site-header">
+    <a class="brand" href="#gioi-thieu" aria-label="Hà Văn Đoàn, về đầu trang">Hà Văn Đoàn<span class="brand-dot" aria-hidden="true"></span></a>
+    <nav aria-label="Điều hướng chính">
+      <a href="#gioi-thieu">Giới thiệu</a>
+      <a href="#hoc-tap">Học tập</a>
+      <a href="#lien-he">Liên hệ</a>
+    </nav>
+  </header>
+  <main id="noi-dung">
+    <section class="hero" id="gioi-thieu" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="intro">Xin chào, mình là Đoàn.</p>
+        <h1 id="hero-title">Học lập trình,<br>làm web từng bước.</h1>
+        <p class="hero-description">Mình là Hà Văn Đoàn, sinh viên lớp CNTT3 tại Trường Đại học Giao thông vận tải. Mình chọn hướng Frontend và đang xây dựng nền tảng HTML, CSS, JavaScript.</p>
+        <a class="button primary" href="#hoc-tap">Xem hướng học của mình</a>
+        <a class="text-link" href="https://github.com/wanzdoan" target="_blank" rel="noopener noreferrer">Ghé GitHub của mình</a>
+      </div>
+      <figure class="profile-figure">
+        <div class="portrait-frame"><img src="assets/avatar.png" alt="Ảnh đại diện trên tài khoản GitHub wanzdoan của Hà Văn Đoàn" width="480" height="480" fetchpriority="high"></div>
+        <figcaption><strong>Hà Văn Đoàn</strong><span>Sinh viên CNTT3</span></figcaption>
+      </figure>
+    </section>
+    <section class="learning section" id="hoc-tap" aria-labelledby="learning-title">
+      <div class="section-lead">
+        <p class="section-number">Học tập</p>
+        <h2 id="learning-title">Bắt đầu từ nền tảng.</h2>
+        <p>Mình muốn hiểu cách một trang web hoạt động, viết giao diện dễ dùng và làm những bài thực hành có thể tự kiểm tra lại.</p>
+        <h3>Những việc mình tập trung</h3>
+        <ul class="focus-list">
+          <li>Ôn lập trình C/Python và cách giải bài toán.</li>
+          <li>Thực hành HTML, CSS và JavaScript.</li>
+          <li>Dùng Git/GitHub để lưu mã và theo dõi thay đổi.</li>
+          <li>Đọc tài liệu và kiểm tra giao diện trên điện thoại.</li>
+        </ul>
+      </div>
+      <div class="study-table-wrap">
+        <table>
+          <caption>Hướng học và cách thực hành</caption>
+          <thead><tr><th scope="col">Nội dung</th><th scope="col">Mình đang hướng tới</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">HTML &amp; CSS</th><td>Viết cấu trúc rõ ràng, bố cục thích ứng với màn hình.</td></tr>
+            <tr><th scope="row">JavaScript</th><td>Xử lý tương tác và kiểm tra dữ liệu biểu mẫu.</td></tr>
+            <tr><th scope="row">Git &amp; GitHub</th><td>Lưu phiên bản mã, viết README và quản lý bài thực hành.</td></tr>
+            <tr><th scope="row">Frontend</th><td>Củng cố nền tảng trước khi học sâu React.</td></tr>
+          </tbody>
+        </table>
+        <p class="table-note">Đây là hướng học cá nhân, không phải danh sách chứng chỉ hay kinh nghiệm làm việc.</p>
+      </div>
+    </section>
+    <section class="contact section" id="lien-he" aria-labelledby="contact-title">
+      <div class="section-lead">
+        <p class="section-number">Liên hệ</p>
+        <h2 id="contact-title">Cùng trao đổi<br>về việc học web.</h2>
+        <p>Bạn có thể góp ý cho bài thực hành hoặc gửi một câu hỏi qua GitHub.</p>
+        <p class="contact-note" id="form-help">Biểu mẫu tạo bản nháp issue trên GitHub. Bạn cần đăng nhập và bấm gửi tại đó; nội dung sẽ công khai sau khi gửi.</p>
+      </div>
+      <form id="contact-form" aria-describedby="form-help">
+        <div class="field"><label for="contact-name">Tên của bạn</label><input id="contact-name" name="name" autocomplete="name" required minlength="2" maxlength="80" placeholder="Bạn muốn mình gọi là gì?"></div>
+        <div class="field"><label for="contact-subject">Chủ đề</label><input id="contact-subject" name="subject" required minlength="3" maxlength="100" placeholder="Ví dụ: Góp ý cho trang cá nhân"></div>
+        <div class="field"><label for="contact-message">Lời nhắn</label><textarea id="contact-message" name="message" rows="5" required minlength="10" maxlength="1000" placeholder="Viết ít nhất 10 ký tự."></textarea></div>
+        <button class="button primary" type="submit">Soạn lời nhắn</button>
+        <div id="form-result" class="form-result" hidden>
+          <p id="form-status" role="status" aria-live="polite"></p>
+          <pre id="message-preview"></pre>
+          <a id="github-draft" class="button secondary" href="https://github.com/wanzdoan/wanzdoan/issues/new" target="_blank" rel="noopener noreferrer">Mở bản nháp trên GitHub</a>
+        </div>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer"><p>Hà Văn Đoàn, CNTT3</p><p>Bài thực hành Nhập môn ngành Công nghệ thông tin, 2026–2027.</p><a href="#gioi-thieu">Về đầu trang</a></footer>
+</body>
+</html>
